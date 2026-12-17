@@ -1,6 +1,4 @@
-Version Control Simulation Reflection
-
-Mia Young
+Version Control Simulation Reflection by Mia Young
 
 Creating and Managing Branches
 
