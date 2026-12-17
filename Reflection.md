@@ -1,0 +1,15 @@
+Version Control Simulation Reflection
+
+Mia Young
+
+Creating and Managing Branches
+
+I started by making an initial commit on main so the project had a starting point to branch from. Before building any features, I created a review/main branch at that starting point. This gave my pull request a fixed "before" version to compare my finished work against. I then created feature/header with git checkout -b, built a basic index.html with a header, and committed it. After switching back to main, I saw that the header was not there, which showed me that each branch keeps its own version of the project. I created a second branch, feature/footer, from main and added a footer. Working this way let each feature develop on its own without affecting the official version of the project. I also added a .gitignore file to keep macOS system files out of the repository.
+
+Handling the Merge Conflict
+
+To simulate a conflict, I went back to feature/header and added a different footer, so both branches had changed the same part of the file. Merging feature/footer into main worked as a fast-forward, but merging feature/header afterward stopped with a conflict. I opened index.html, read the conflict markers to see which version came from each branch, and combined them into one clean page with a single header and footer. I removed the markers, staged the file, and committed the merge. Running git status confirmed that the conflict was fully resolved.
+
+How Pull Requests Support Quality and Collaboration
+
+Opening a pull request from main into review/main showed every change in one place, which made it easy to check my own work before anyone else saw it. The description explained what I changed and why. Reviewing a classmate's pull request showed me how comments and approvals catch mistakes early and keep a team in agreement on what gets merged. Pull requests turn individual work into a shared, reviewable process.
